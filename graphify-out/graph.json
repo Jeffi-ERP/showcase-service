@@ -336,7 +336,7 @@
 {"label":"owners.ts","file_type":"code","source_file":"packages/store-core/src/lib/tenant-registry/owners.ts","source_location":"L1","_origin":"ast","id":"tenant_registry_owners","external":true,"unit":"packages/store-core"},
 {"label":"getOwnerById()","file_type":"code","source_file":"packages/store-core/src/lib/tenant-registry/owners.ts","source_location":"L48","_origin":"ast","id":"tenant_registry_owners_getownerbyid","external":true,"unit":"packages/store-core"},
 {"label":"shared.ts","file_type":"code","source_file":"packages/store-core/src/lib/tenant-registry/shared.ts","source_location":"L1","_origin":"ast","id":"tenant_registry_shared","external":true,"unit":"packages/store-core"},
-{"label":"controlPlanePool()","file_type":"code","source_file":"packages/store-core/src/lib/tenant-registry/shared.ts","source_location":"L58","_origin":"ast","id":"tenant_registry_shared_controlplanepool","external":true,"unit":"packages/store-core"},
+{"label":"controlPlanePool()","file_type":"code","source_file":"packages/store-core/src/lib/tenant-registry/shared.ts","source_location":"L59","_origin":"ast","id":"tenant_registry_shared_controlplanepool","external":true,"unit":"packages/store-core"},
 {"label":"PER_DAY","file_type":"code","source_file":"showcase-service/src/app/api/track/route.ts","source_location":"L16","_origin":"ast","id":"track_route_per_day"},
 {"label":"PER_SITE","file_type":"code","source_file":"showcase-service/src/app/api/track/route.ts","source_location":"L15","_origin":"ast","id":"track_route_per_site"},
 {"label":"{ recordBeacon, siteForHost, hit }","file_type":"code","source_file":"showcase-service/tests/api/track/route.test.ts","source_location":"L8","_origin":"ast","id":"track_route_test_recordbeacon_siteforhost_hit"},
